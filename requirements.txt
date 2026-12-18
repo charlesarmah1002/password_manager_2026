@@ -1,0 +1,5 @@
+# Runtime
+cryptography>=42.0
+
+# Windows executable build
+pyinstaller>=6.0
